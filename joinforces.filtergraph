@@ -61,22 +61,6 @@
       </OUTPUTS>
     </LAYOUT>
   </FILTER>
-  <FILTER uid="5" x="0.4975" y="0.6875" useARA="0">
-    <PLUGIN name="JoinForces" format="VST3" category="Fx" manufacturer="Wildergarden"
-            version="0.0.1" file="C:\Program Files\Common Files\VST3\JoinForces.vst3\Contents\x86_64-win\JoinForces.vst3"
-            uniqueId="86232b99" isInstrument="0" fileTime="199cf5a370a" infoUpdateTime="199cf5d446d"
-            numInputs="2" numOutputs="2" isShell="0" hasARAExtension="0"
-            uid="810a405d"/>
-    <STATE>191.VMjLgXK....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9XCLt3hKt3hKt3hKt3hYRUUSTEETIckVwTjQisVTTgkdEYjKAQjYPQSPWgUdMcjKAQjct3hdA4hKt3hKt3hKtnTUv.UQAslXuk0UXoWUFE0YQcEV77RRC8Vav8lak4Fc9vyKVMEUy.Ea0cVZtMEcgQWY9..</STATE>
-    <LAYOUT>
-      <INPUTS>
-        <BUS index="0" layout="L R"/>
-      </INPUTS>
-      <OUTPUTS>
-        <BUS index="0" layout="L R"/>
-      </OUTPUTS>
-    </LAYOUT>
-  </FILTER>
   <FILTER uid="6" x="0.525" y="0.4959677419354839" useARA="0">
     <PLUGIN name="Sine Wave Synth" format="Internal" category="Synth" manufacturer="JUCE"
             version="8.0.10" file="Sine Wave Synth" uniqueId="16fd76a8" isInstrument="1"
@@ -90,9 +74,63 @@
       </OUTPUTS>
     </LAYOUT>
   </FILTER>
+  <FILTER uid="7" x="0.49875" y="0.7157258064516129" useARA="0" uiLastX_Normal="131"
+          uiLastY_Normal="83" uiopen_Normal="1">
+    <PLUGIN name="Antialiased Hard Clipper" format="VST3" category="Fx" manufacturer="Wildergarden"
+            version="0.0.1" file="C:\Program Files\Common Files\VST3\Antialiased Hard Clipper.vst3\Contents\x86_64-win\Antialiased Hard Clipper.vst3"
+            uniqueId="5a64824b" isInstrument="0" fileTime="19ae6175971" infoUpdateTime="19ae6194a71"
+            numInputs="2" numOutputs="2" isShell="0" hasARAExtension="0"
+            uid="1effc95f"/>
+    <STATE>326.VMjLgzS....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9DiMv3hUMoFSmIWQt3hKt7zJlcUXxEDZisVRxH1a3vVX3fjTLQmKogjYTwVXogiQY8FMwjENHIUUTkEUKMCR38TNtHzSAcldPYFTGoEdUEiX0cmQYgCRBwDcHMESzn1TNQiZS4zLlMDSxn1PLICQogjYLYTXuEzQhsVRGUEMAcUV3fjPLg1Mn8jKt3hKt3hKt3hKt3hRUACTEEzZh8VVWgkdUYTTmE0UX4BQP4hPqcjXm0jLh4BQP4xPt.0Qt3hKt3hKt3hKtQUUCUEQTg2ZrM1YQcUVDUjQicVP77RRC8Vav8lak4Fc9vyKVMEUy.Ea0cVZtMEcgQWY9..</STATE>
+    <LAYOUT>
+      <INPUTS>
+        <BUS index="0" layout="L R"/>
+      </INPUTS>
+      <OUTPUTS>
+        <BUS index="0" layout="L R"/>
+      </OUTPUTS>
+    </LAYOUT>
+  </FILTER>
+  <FILTER uid="8" x="0.63625" y="0.4954954954954955" useARA="0" uiLastX_Normal="319"
+          uiLastY_Normal="283" uiopen_Normal="0">
+    <PLUGIN name="MOscillator" format="VST3" category="Fx|Tools" manufacturer="MeldaProduction"
+            version="17.06" file="C:\Program Files\Common Files\VST3\MeldaProduction\Tools\MOscillator.vst3"
+            uniqueId="1ecc812b" isInstrument="0" fileTime="199c32ed778" infoUpdateTime="19ae6194a71"
+            numInputs="4" numOutputs="2" isShell="0" hasARAExtension="0"
+            uid="f2acd018"/>
+    <STATE>1517.VMjLgPdA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9TSLx3xLuM1UPYjbRMDQDMjQNQ1c1jiQHoWbBszTygTMIYidvTkaPcUM34TQ1XlLrESSzMlcuMkU3olPR8DRBkiP1DlY3EiUDomXLU1Y2r1Jtr1TxECdz7FL4.kcIQTaPE0M2ECQtcjKvkmdCYEZBomKGAWczc0JDgWROUzYQYGMW4RM381SLMGZuYULy0TYosTLnUTTx.mKBoDTqzVLz3TPgkTL0cDMjYUTocERwLiLoAUMzE0UkASSoQWQ5QCUTgkRDAkSiI1RMgSZVglP38lXJQjXikjb2gDRoQ0JiUUQw.SMosDRJIGd2sBdAAiL0HkLgkGYhkiZtLWNvLjRTcEbsUUX0HDYQY2PRUUa3MELsk1JGk0LIg2Qik1bG0zSDI2R3zDdrIkcZ41X2nkbOk0LKkiYlI2SwHjRHszR4oULyTCTPElUTQUUUcEVJYkKJYWNLEUXmIGSgsxTvYzTt4RV0sxPEQWSicmKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKtvyKIMzasA2atUlaz4COIUDYoQ2Pu4Fcx8FarUlb9TSLx3xLuM1UPYjbRMDQDMjQNQ1c1jiQHoWbBszTygTMIYidvTkaPcUM34TQ1XlLrESSzMlcuMkU3olPR8DRBkiP1DlY3EiUDomXLU1Y2r1Jtr1TxECdz7FL4.kcIQTaPE0M2ECQtcjKvkmdCYEZBomKGAWczc0JDgWROUzYQYGMW4RM381SLMGZuYULy0TYosTLnUTTx.mKBoDTqzVLz3TPgkTL0cDMjYUTocERwLiLoAUMzE0UkASSoQWQ5QCUTgkRDAkSiI1RMgSZVglP38lXJQjXikjb2gDRoQ0JiUUQw.SMosDRJIGd2sBdAAiL0HkLgkGYhkiZtLWNvLjRTcEbsUUX0HDYQY2PRUUa3MELsk1JGk0LIg2Qik1bG0zSDI2R3zDdrIkcZ41X2nkbOk0LKkiYlI2SwHjRHszR4oULyTCTPElUTQUUUcEVJYkKJYWNLEUXmIGSgsxTvYzTt4RV0sxPEQWSicGSA4hKt3xSowTaPQFatcUPAAWQ1LDQt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKtvyKIUDYoQ2Pu4Fcx8FarUlb9vyKVMEUy.Ea0cVZtMEcgQWY9..</STATE>
+    <LAYOUT>
+      <INPUTS>
+        <BUS index="0" layout="L R"/>
+        <BUS index="1" layout="L R"/>
+      </INPUTS>
+      <OUTPUTS>
+        <BUS index="0" layout="L R"/>
+      </OUTPUTS>
+    </LAYOUT>
+  </FILTER>
+  <FILTER uid="9" x="0.17" y="0.7342342342342343" useARA="0" uiLastX_Normal="1053"
+          uiLastY_Normal="262" uiopen_Normal="1">
+    <PLUGIN name="MOscilloscope" format="VST3" category="Fx|Tools" manufacturer="MeldaProduction"
+            version="17.06" file="C:\Program Files\Common Files\VST3\MeldaProduction\Tools\MOscilloscope.vst3"
+            uniqueId="1ecc862b" isInstrument="0" fileTime="199c32edf48" infoUpdateTime="19ae6194a72"
+            numInputs="2" numOutputs="2" isShell="0" hasARAExtension="0"
+            uid="f4e07c68"/>
+    <STATE>835.VMjLgny....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9HSM13xLuM1ULcjbBIjPDQjKFQVMRIiMMgjawMVVqIEbgQmRwjTQowjP0QGbKgGZSYCR1HWQQcTMYEmLxIzZNAyJv7zLGgWZwAGdKMiQCgFQx.0PZYkM3XTXGMDdUYFVrcCZwbmQ3ITXlQyRtjkVwc2TzIUdS0jcmEzYwICcg8DRSgTbxDERvMlXvUUUoUiUP4BdoMybNkFNLEEVyg2ZPgDbFMSTzjFSWgCR1.UTLIUS3LUaDszZY0lRGAUZxDWajsjYVgkbxHSZ4LkP4jjcv31UkcVUhMWZu4xMqrxJq7jKt3hKt3hKt3hKt3hKt3hcqrxJqrhK27jKtPjKt3hKl4hKt3hKZ4hKt3hKt3hKt.kKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hK0PjdJMVPt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3BOujzPu0Fbu4VYtQmO7jTQjkFcC8lazI2arwVYx4iL0XiKy71XWwzQxIjPBQDQtXDY0HkL1zDRtE2XYslTvEFcJESREkFSBUGcvsDdnMkMHYibEE0Q0jUbxHmPq4DLq.ySybDdoEGb3szLFMDZDICTCokU1fiQgczP3UkYXw1MnEycFgmPgYFMK4RVZE2cSQmT4MUS1cVPmEmLzE1SHMERwISTHA2XhAWUUkVMVAkK3k1Ly4TZ3vTTXMGdqAERvYzLQQSZLcENHYCTQwjTMgyTsQzRqkUaJcDToISbsQ1RlYEVxIiLokyTBkSR1AiaWU1YUI1bo81JC4hKtXmaYwFM47jKt3hKt3hKt3hK14hKt3hKtbyS2rBQt3hKt3hKt3hKt3hKt3hKt3hKt3BTt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKtfSagUyZt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO..</STATE>
+    <LAYOUT>
+      <INPUTS>
+        <BUS index="0" layout="L R"/>
+      </INPUTS>
+      <OUTPUTS>
+        <BUS index="0" layout="L R"/>
+      </OUTPUTS>
+    </LAYOUT>
+  </FILTER>
   <CONNECTION srcFilter="2" srcChannel="4096" dstFilter="6" dstChannel="4096"/>
-  <CONNECTION srcFilter="5" srcChannel="0" dstFilter="3" dstChannel="0"/>
-  <CONNECTION srcFilter="5" srcChannel="1" dstFilter="3" dstChannel="1"/>
-  <CONNECTION srcFilter="6" srcChannel="0" dstFilter="5" dstChannel="0"/>
-  <CONNECTION srcFilter="6" srcChannel="1" dstFilter="5" dstChannel="1"/>
+  <CONNECTION srcFilter="7" srcChannel="0" dstFilter="3" dstChannel="0"/>
+  <CONNECTION srcFilter="7" srcChannel="1" dstFilter="3" dstChannel="1"/>
+  <CONNECTION srcFilter="7" srcChannel="0" dstFilter="9" dstChannel="0"/>
+  <CONNECTION srcFilter="7" srcChannel="1" dstFilter="9" dstChannel="1"/>
+  <CONNECTION srcFilter="8" srcChannel="0" dstFilter="7" dstChannel="0"/>
+  <CONNECTION srcFilter="8" srcChannel="1" dstFilter="7" dstChannel="1"/>
 </FILTERGRAPH>

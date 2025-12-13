@@ -8,7 +8,7 @@
 
 #include "melatonin_inspector/melatonin_inspector.h"
 
-#define MELATONIN_INSPECT true
+#define MELATONIN_INSPECT false
 
 //==============================================================================
 class PluginEditor : public juce::AudioProcessorEditor, public juce::Button::Listener, public juce::Timer
